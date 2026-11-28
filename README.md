@@ -305,3 +305,10 @@ git push -u origin main
 | 3.4 PKs, FKs, normalization | ✅ Matches the Lab 04 data dictionary |
 | API testing with Postman | ✅ Collection with test scripts |
 | Git & GitHub | ✅ See "Pushing to GitHub" |
+
+---
+
+## Troubleshooting
+- **Cannot connect to MySQL:** make sure MySQL/XAMPP is running on port 3306 and the credentials in `.env` are correct.
+- **Unknown database `careconnect_db`:** create it first with `CREATE DATABASE careconnect_db;`
+- **429 Too Many Requests on login:** wait one minute (limit is 10 attempts per minute).
