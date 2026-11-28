@@ -322,3 +322,14 @@ curl -X POST http://localhost:3000/api/v1/auth/login \
   -d '{"email":"admin@careconnect.com","password":"Admin@123"}'
 ```
 Use the returned token as `Authorization: Bearer <token>` on protected routes.
+
+---
+
+## Available Scripts
+| Command | What it does |
+|---|---|
+| `npm run start:dev` | Start the server in watch mode |
+| `npm run build` | Compile the project to `dist/` |
+| `npm run start:prod` | Run the compiled build |
+| `npm run seed` | Create demo data |
+| `npm run seed:fresh` | Reset tables and reload demo data |
