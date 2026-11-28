@@ -312,3 +312,13 @@ git push -u origin main
 - **Cannot connect to MySQL:** make sure MySQL/XAMPP is running on port 3306 and the credentials in `.env` are correct.
 - **Unknown database `careconnect_db`:** create it first with `CREATE DATABASE careconnect_db;`
 - **429 Too Many Requests on login:** wait one minute (limit is 10 attempts per minute).
+
+---
+
+## Quick API Example
+```bash
+curl -X POST http://localhost:3000/api/v1/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email":"admin@careconnect.com","password":"Admin@123"}'
+```
+Use the returned token as `Authorization: Bearer <token>` on protected routes.
